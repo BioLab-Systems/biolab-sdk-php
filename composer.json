@@ -1,0 +1,36 @@
+{
+    "name": "biolabrun/sdk",
+    "description": "Official PHP SDK for the BioLab.run API: workspaces, projects, samples, runs, events, project files, uploads and webhook signature checks.",
+    "type": "library",
+    "license": "Apache-2.0",
+    "keywords": ["biolab", "biolab.run", "genomics", "sdk", "api", "webhooks"],
+    "homepage": "https://docs.biolab.run/development/sdks/",
+    "support": {
+        "docs": "https://docs.biolab.run/development/sdks/",
+        "email": "hi@biolab.run"
+    },
+    "authors": [
+        {"name": "BioLab.run", "email": "hi@biolab.run", "homepage": "https://biolab.run"}
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "ext-hash": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {"BioLabRun\\Sdk\\": "src/"}
+    },
+    "autoload-dev": {
+        "psr-4": {"BioLabRun\\Sdk\\Tests\\": "tests/"}
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
